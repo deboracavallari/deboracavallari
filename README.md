@@ -117,8 +117,8 @@
 <br />
 
 <p>
-  <a href="https://github.com/debora-cavallari-pagarme" style="text-decoration: none;">
-    <img height="250" float="left" src="https://github-readme-stats.vercel.app/api?username=debora-cavallari-pagarme&show_icons=true&hide_border=true&theme=dracula"></img>
-    <img height="250" float="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debora-cavallari-pagarme&hide_border=true&theme=dracula"></img>  
+  <a href="https://github.com/deboracavallari" style="text-decoration: none;">
+    <img height="250" float="left" src="https://github-readme-stats.vercel.app/api?username=deboracavallari&show_icons=true&hide_border=true&theme=dracula"></img>
+    <img height="250" float="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deboracavallari&hide_border=true&theme=dracula"></img>  
   </a>
 </p>
