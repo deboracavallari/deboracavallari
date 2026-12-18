@@ -33,6 +33,10 @@ Most of my professional work lives in private company repositories, so it doesn'
 
 **Observability:** Datadog · Prometheus · Grafana · OpenTelemetry
 
+## 🤖 AI
+
+I've built products with AI at the core — systems that generate AI-driven conversations for end customers — and I use AI heavily in my day-to-day engineering: agent skills, multi-agent workflows, and MCP servers for debugging and development.
+
 ## 📫 Find me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debora-cl)
